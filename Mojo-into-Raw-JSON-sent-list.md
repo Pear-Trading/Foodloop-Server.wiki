@@ -32,16 +32,6 @@ Extracts JSON data, so for example in this scenario it would get this JSON:
 And out of that would get the "SOMETHING" as text data.
 
 ```Perl
-$self->render( status => 403 );
-```
-Sends as the JSON:
-```JSON
-{
-  "status": 403,
-}
-```
-
-```Perl
 my $json = $self->req->json;
 ```
 Extracts the HTTP request information of the JSON.
