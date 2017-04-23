@@ -29,7 +29,7 @@ Takes a `application/json` payload. The JSON can be one of the following types:
 ```
 {
   token : <signup token>,
-  usertype : 'customer',
+  usertype : 'organisation',
   email : <email (used for login)>,
   name : <organisation name>,
   street_name : <organisation street address>,
